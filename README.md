@@ -9,6 +9,7 @@ Muse 的技能库：把做过的项目、设备和服务写成可复用的操作
 | Skill | 说明 |
 |---|---|
 | [device-connections](device-connections/SKILL.md) | 连接台式机、云电脑和安卓平板（Tailscale、WinRM、adb、代理） |
+| [cloud-pc-lan](cloud-pc-lan/SKILL.md) | 连云电脑（Tailscale 虚拟局域网 + WinRM）：尾网拓扑、WinRM 命令、出口代理与排障 |
 | [auto-release-loop](auto-release-loop/SKILL.md) | 全自动迭代发布循环：云端编译、发版、实测、修 bug，一直循环 |
 | [tv-app-build-release](tv-app-build-release/SKILL.md) | 电视和电脑应用构建、测试与发版（OrionTV、FongMi、mytv、UnBox、TiviMateWin） |
 | [live-source-phoenix](live-source-phoenix/SKILL.md) | 直播源与凤凰秀：M3U、腾讯云函数、官方源 token、签名过期 |

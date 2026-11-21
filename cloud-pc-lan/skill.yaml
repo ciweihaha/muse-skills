@@ -1,0 +1,5 @@
+name: "cloud-pc-lan"
+title: "连云电脑（Tailscale 虚拟局域网 + WinRM）"
+description: "通过 Tailscale 虚拟局域网连云电脑：尾网拓扑、WinRM 命令、出口代理与排障，照着做就能连上。"
+category: "Work and knowledge"
+include_in_prompt: true
