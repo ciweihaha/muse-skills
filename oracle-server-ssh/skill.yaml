@@ -1,0 +1,5 @@
+name: "oracle-server-ssh"
+title: "登录甲骨文和谷歌云服务器"
+description: "用 SSH 密钥登录甲骨文东京节点和谷歌云服务器，直连或走 Tailscale，照着做就能连上。"
+category: "Work and knowledge"
+include_in_prompt: true
