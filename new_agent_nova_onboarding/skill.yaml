@@ -1,0 +1,5 @@
+name: "new_agent_nova_onboarding"
+title: "新智能体接入与 Nova 对接"
+description: "新 Muse 账号加入团队、旧账号重置后重新接入、智能体接入笔记本和云电脑：起名、立规则、建连接、只收 SSH 公钥、写入两台机器、登录验证、名册登记，已好未好一起报。"
+category: "Work and knowledge"
+include_in_prompt: true
