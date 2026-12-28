@@ -1,0 +1,5 @@
+name: "cm-cloud-manage"
+title: "中国移动云盘Skill"
+description: "中国移动云盘（和彩云/139云盘）文件、分享、相簿与授权管理 v2.1.2。当前仅存 SKILL.md，缺 references 与 scripts 包内 CLI，未授权不能实际调用；授权扫码只能 Zhongyin 本人完成。"
+category: "Work and knowledge"
+include_in_prompt: true
